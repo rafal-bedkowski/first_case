@@ -71,3 +71,4 @@ them in the repo).
 
 Week 1 MVP: random case + framework guide + basic event logging.
 Feedback form (table already exists) is week 2.
+# first_case
