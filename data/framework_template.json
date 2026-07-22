@@ -1,0 +1,29 @@
+{
+  "steps": [
+    {
+      "key": "clarify",
+      "title": "1. Clarify",
+      "generic": "Before you answer, ask questions. What's the business goal here? What data do we already have? Who exactly is the user?"
+    },
+    {
+      "key": "user",
+      "title": "2. Pick a user",
+      "generic": "Describe 2-3 possible user segments, then pick one to focus on and say why. Don't try to solve for everyone at once."
+    },
+    {
+      "key": "root_cause",
+      "title": "3. Find the real problem",
+      "generic": "Come up with 2-3 hypotheses for why this is happening. Don't jump to a solution before you've named the likely cause."
+    },
+    {
+      "key": "solution",
+      "title": "4. Propose a solution",
+      "generic": "Give 2-3 possible solutions, pick one, and explain the trade-off of why that one over the others."
+    },
+    {
+      "key": "metrics",
+      "title": "5. Measure success",
+      "generic": "Name the one number that would tell you this actually worked."
+    }
+  ]
+}

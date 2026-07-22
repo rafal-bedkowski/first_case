@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Case — Product Sense Practice</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>First Case</h1>
+      <p class="subtitle">Product sense case interviews, explained for people who've never done one before.</p>
+    </header>
+
+    <section class="controls">
+      <label for="category">Category</label>
+      <select id="category">
+        <option value="">All categories</option>
+        <option value="consumer">Consumer</option>
+        <option value="b2b">B2B</option>
+        <option value="ai_llm">AI / LLM</option>
+        <option value="growth">Growth</option>
+      </select>
+      <button id="new-case-btn">Give me a case</button>
+    </section>
+
+    <section id="case-area" class="case-area hidden">
+      <div class="case-card">
+        <span id="case-category-badge" class="badge"></span>
+        <p id="case-prompt" class="prompt"></p>
+      </div>
+
+      <div class="framework">
+        <h2>How to work through it</h2>
+        <ol id="framework-steps"></ol>
+      </div>
+    </section>
+
+    <p id="empty-state" class="empty-state">Click "Give me a case" to get started.</p>
+  </main>
+
+  <script>
+    window.FRAMEWORK = {{ framework | tojson }};
+  </script>
+  <script src="/static/script.js"></script>
+</body>
+</html>

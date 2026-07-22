@@ -1,0 +1,262 @@
+[
+  {
+    "id": "consumer-01",
+    "category": "consumer",
+    "difficulty": "beginner",
+    "prompt_text": "A language-learning app is losing most of its users after the first week. How would you approach this problem?",
+    "hints": [
+      "Are we losing everyone equally, or is one segment (e.g. free vs paid, new vs returning) dropping off much faster?",
+      "Pick either brand-new users or users who tried once before and churned — the problem is probably different for each.",
+      "Common causes in learning apps: no habit formed yet, the first lesson is too hard, or users don't feel any progress.",
+      "Solutions could include a shorter first lesson, a streak/reminder mechanic, or showing progress more visibly early on.",
+      "Day-7 retention rate is the obvious metric — but also check completion rate of lesson 1 as a leading indicator."
+    ]
+  },
+  {
+    "id": "consumer-02",
+    "category": "consumer",
+    "difficulty": "beginner",
+    "prompt_text": "Users of a food delivery app frequently add items to their cart but abandon before checkout. What do you do?",
+    "hints": [
+      "Ask: is this happening more on mobile vs desktop, or for first-time orders vs repeat orders?",
+      "First-time orderers likely abandon for different reasons than repeat customers (trust vs friction).",
+      "Hypotheses: delivery fee shown too late, minimum order size, long checkout form, or restaurant ETA looks too long.",
+      "Consider surfacing total cost earlier, or a guest checkout option to remove friction.",
+      "Cart-to-order conversion rate is your headline metric; track it separately by new vs returning users."
+    ]
+  },
+  {
+    "id": "consumer-03",
+    "category": "consumer",
+    "difficulty": "intermediate",
+    "prompt_text": "A photo-sharing app notices engagement dropping specifically among users over 40. How would you investigate and respond?",
+    "hints": [
+      "Clarify what 'engagement' means here — posts, comments, time in app? Each points to a different problem.",
+      "Focus on the 40+ segment specifically rather than the whole user base — their needs likely differ from younger users.",
+      "Hypotheses: feature changes optimized for younger users, feeling out of place in the content mix, or a UI redesign that hurt usability.",
+      "A solution might be a dedicated feed or community space, not necessarily new features — sometimes it's about feeling welcome.",
+      "Track weekly active rate and session frequency specifically for this age segment, not just app-wide averages."
+    ]
+  },
+  {
+    "id": "consumer-04",
+    "category": "consumer",
+    "difficulty": "intermediate",
+    "prompt_text": "A fitness app's premium subscription conversion rate is much lower than the industry benchmark. What's your approach?",
+    "hints": [
+      "Ask where in the funnel people drop off — do they never see the paywall, see it and bounce, or start a trial and not convert?",
+      "Segment free users who are highly active vs barely active — the pitch to each should differ.",
+      "Hypotheses: unclear value proposition, price shown too early, or premium features don't match what active users actually want.",
+      "Consider a feature-gated trial tied to a moment of high engagement, rather than a generic 'upgrade' banner.",
+      "Free-to-paid conversion rate is the obvious number, but also watch trial-start rate to isolate where the funnel breaks."
+    ]
+  },
+  {
+    "id": "consumer-05",
+    "category": "consumer",
+    "difficulty": "beginner",
+    "prompt_text": "Users complain that a streaming service's content discovery is bad — they can never find something to watch. How do you tackle this?",
+    "hints": [
+      "Clarify: is this about search, browsing/recommendations, or just too many options with no guidance?",
+      "New users vs long-time users likely have very different discovery problems — pick one.",
+      "Hypotheses: recommendations feel generic, browsing requires too many clicks, or there's no way to filter by mood/context.",
+      "A solution doesn't have to be a new algorithm — better categorization or a 'surprise me' feature can be a cheap first step.",
+      "Track time-to-first-play per session and % of sessions that end without watching anything."
+    ]
+  },
+  {
+    "id": "b2b-01",
+    "category": "b2b",
+    "difficulty": "beginner",
+    "prompt_text": "Your company sells invoicing software to small accounting firms. Clients complain that new employees take too long to learn it. What do you do?",
+    "hints": [
+      "In B2B, the buyer (firm owner) and the user (new employee) are often different people — clarify whose pain point this really is.",
+      "Focus on the new-employee user specifically, since that's who experiences the learning curve directly.",
+      "Hypotheses: unclear onboarding flow, too many features shown at once, or no in-context guidance for common tasks.",
+      "Consider an interactive onboarding checklist or contextual tooltips rather than a long training document.",
+      "Time-to-first-invoice-created for new employees is a strong proxy metric for learning curve."
+    ]
+  },
+  {
+    "id": "b2b-02",
+    "category": "b2b",
+    "difficulty": "intermediate",
+    "prompt_text": "Sales reps at your client companies have stopped logging call notes in your CRM tool. How do you approach this?",
+    "hints": [
+      "Ask: did this happen suddenly (something broke or changed) or gradually (fatigue, low perceived value)?",
+      "Reps are the day-to-day user here, even though sales managers are often the actual buyer — focus on the rep's experience.",
+      "Hypotheses: logging takes too many steps, reps don't see any benefit from doing it, or a recent UI change added friction.",
+      "A solution might be auto-capturing notes from calls/emails instead of asking reps to type manually.",
+      "Track % of calls with a logged note, and whether it correlates with time since a specific product change."
+    ]
+  },
+  {
+    "id": "b2b-03",
+    "category": "b2b",
+    "difficulty": "intermediate",
+    "prompt_text": "A major client asks you to build a feature that only about 2% of their teams would use. Do you build it?",
+    "hints": [
+      "Clarify: is this client strategically important (e.g. biggest account, or a signal of a broader market need)?",
+      "Consider two 'users' here: the requesting client and your broader customer base — their interests might conflict.",
+      "Hypothesis to test: is the 2% usage because the feature is niche, or because it's hard to discover/use today?",
+      "A solution might be a smaller, cheaper version of the feature, or solving the underlying need differently without full build.",
+      "Weigh expected revenue/retention impact against engineering cost — and check if other clients have asked for something similar."
+    ]
+  },
+  {
+    "id": "b2b-04",
+    "category": "b2b",
+    "difficulty": "advanced",
+    "prompt_text": "A project management tool for construction companies had a successful pilot, but adoption has plateaued since going company-wide. What's your plan?",
+    "hints": [
+      "Ask what changed between the pilot group and the full rollout — team size, roles, or use cases can differ a lot.",
+      "Pilot users are often enthusiasts; the broader rollout includes users who never asked for this tool — treat them differently.",
+      "Hypotheses: pilot users got hands-on training the rest didn't, or the tool doesn't fit non-office roles (e.g. site workers).",
+      "Consider role-specific onboarding, or a simplified mobile view for field workers vs office staff.",
+      "Track weekly active usage by role/team, not just company-wide adoption %, to see where it's actually plateauing."
+    ]
+  },
+  {
+    "id": "b2b-05",
+    "category": "b2b",
+    "difficulty": "advanced",
+    "prompt_text": "Renewal rate is dropping for one specific customer segment of your supply chain SaaS. How do you investigate and respond?",
+    "hints": [
+      "Clarify what defines this segment — company size, industry, or how long they've been a customer?",
+      "Distinguish the economic buyer (who signs the renewal) from the day-to-day users — churn reasons can differ between them.",
+      "Hypotheses: a competitor targeting this segment, a pricing tier mismatch, or the product missing a feature this segment needs.",
+      "Consider a segment-specific retention play (e.g. tailored onboarding, pricing adjustment) rather than a generic fix.",
+      "Track renewal rate and NPS specifically for this segment over time, and compare against a similar segment that isn't churning."
+    ]
+  },
+  {
+    "id": "ai_llm-01",
+    "category": "ai_llm",
+    "difficulty": "beginner",
+    "prompt_text": "An online shoe store wants to add an AI chatbot for customer service. How would you design this?",
+    "hints": [
+      "Clarify: what's the goal — reducing support tickets, faster responses, or 24/7 coverage?",
+      "Pick a primary user scenario first (e.g. order status questions) rather than trying to handle everything at launch.",
+      "Ask: what happens when the model doesn't know the answer or gets it wrong? This is the key risk in any AI product.",
+      "A solution should include a clear handoff to a human for cases outside the bot's confidence, not just a generic fallback message.",
+      "Track containment rate (issues resolved without human handoff) alongside customer satisfaction — containment alone can hide bad experiences."
+    ]
+  },
+  {
+    "id": "ai_llm-02",
+    "category": "ai_llm",
+    "difficulty": "advanced",
+    "prompt_text": "An AI tool summarizes legal contracts for lawyers, but lawyers say they don't trust the output. What's your approach?",
+    "hints": [
+      "Clarify: is 'don't trust' about accuracy, about not understanding how the summary was generated, or fear of liability?",
+      "The user here (lawyer) has a professional and legal responsibility — trust requirements are much higher than a typical consumer product.",
+      "Hypotheses: no source citations, summaries miss edge cases, or lawyers weren't involved in defining what 'good' looks like.",
+      "A likely solution: show source-linked highlights for every summarized claim, so lawyers can verify rather than blindly trust.",
+      "Track how often lawyers override or ignore the AI summary — that behavior signal matters more than a generic accuracy score."
+    ]
+  },
+  {
+    "id": "ai_llm-03",
+    "category": "ai_llm",
+    "difficulty": "intermediate",
+    "prompt_text": "An AI writing assistant for marketers generates a lot of content, but users rarely end up publishing what it produces. Why, and what do you do?",
+    "hints": [
+      "Clarify what 'not publishing' means — do they generate and abandon, or generate and heavily rewrite before publishing?",
+      "Segment by use case (social captions vs long-form blog posts) — the gap between generation and publishing may differ a lot.",
+      "Hypotheses: generic/off-brand tone, factual mistakes users don't trust, or output requiring too much editing to feel worth it.",
+      "Consider letting users set brand voice/tone upfront, or making edits faster inline rather than starting over.",
+      "Track publish rate of generated content, not just generation volume — volume without publishing means the product isn't delivering value."
+    ]
+  },
+  {
+    "id": "ai_llm-04",
+    "category": "ai_llm",
+    "difficulty": "intermediate",
+    "prompt_text": "An internal AI helpdesk bot for employees launched with excitement, but usage is now very low. What's going on and what do you do?",
+    "hints": [
+      "Ask: did people try it once and stop, or have they never tried it at all?",
+      "Focus on a specific employee group (e.g. new hires vs long-tenured staff) — their helpdesk needs likely differ.",
+      "Hypotheses: bot gives unhelpful/generic answers, employees don't trust it for sensitive questions, or they simply forgot it exists.",
+      "A solution could be surfacing the bot inside tools employees already use daily, instead of a separate destination.",
+      "Track weekly active users and, importantly, resolution rate without escalation to a human — low usage with high escalation points to trust, not awareness."
+    ]
+  },
+  {
+    "id": "ai_llm-05",
+    "category": "ai_llm",
+    "difficulty": "advanced",
+    "prompt_text": "Hiring managers say an AI-powered resume screener is rejecting good candidates. How do you approach this?",
+    "hints": [
+      "Clarify: 'good candidates' according to whom — is there a clear definition, or is this based on a few anecdotal complaints?",
+      "Two users here: hiring managers (who need good shortlists) and candidates (who are affected by rejection) — the second has real stakes.",
+      "Hypotheses: the model overfits to keyword matching, was trained on biased historical data, or the criteria don't reflect the actual role.",
+      "A solution should include a human-in-the-loop review for borderline cases, not just retuning the model silently.",
+      "Track false-rejection rate (via manual audits) alongside hiring manager satisfaction — this is a case where you can't rely on engagement metrics alone."
+    ]
+  },
+  {
+    "id": "growth-01",
+    "category": "growth",
+    "difficulty": "beginner",
+    "prompt_text": "Sign-ups for your app are growing, but only about 10% of new users come back after the first week. What do you do?",
+    "hints": [
+      "Clarify: has sign-up quality changed recently (e.g. a new acquisition channel bringing less engaged users)?",
+      "Separate users by acquisition channel — a paid-ads user and a referral user likely behave very differently.",
+      "Hypotheses: onboarding doesn't get users to their first 'aha moment', or the core value isn't clear within the first session.",
+      "Consider redesigning onboarding around getting users to one key action fast, rather than a full feature tour.",
+      "Day-7 retention is the metric to move — but track it by acquisition channel and by whether the user hit an 'aha moment' first."
+    ]
+  },
+  {
+    "id": "growth-02",
+    "category": "growth",
+    "difficulty": "intermediate",
+    "prompt_text": "Your referral program has a low share rate — few users ever refer a friend. How do you improve it?",
+    "hints": [
+      "Clarify: is the problem that few users see the referral prompt, or that they see it and choose not to share?",
+      "Focus on your most engaged/satisfied users first — they're the most likely to refer if asked at the right moment.",
+      "Hypotheses: the incentive is unclear or weak, the ask comes at the wrong moment, or sharing itself is too much friction.",
+      "Consider prompting right after a moment of delight, and making the incentive concrete and easy to understand.",
+      "Track share rate (% of eligible users who share) separately from conversion rate of the people they refer — they're different problems."
+    ]
+  },
+  {
+    "id": "growth-03",
+    "category": "growth",
+    "difficulty": "advanced",
+    "prompt_text": "Free-to-paid conversion dropped noticeably right after a pricing change. What's your plan?",
+    "hints": [
+      "Clarify exactly what changed — price amount, tiers, or what's included in free vs paid.",
+      "Segment by whether users signed up before or after the pricing change — their expectations differ.",
+      "Hypotheses: new price feels misaligned with perceived value, a previously free feature is now paywalled and users feel burned, or competitors are cheaper.",
+      "A solution might be grandfathering existing users, or better communicating the value behind the new price rather than reverting it outright.",
+      "Track conversion rate by cohort (pre/post change) and watch for a spike in churn or support complaints referencing price."
+    ]
+  },
+  {
+    "id": "growth-04",
+    "category": "growth",
+    "difficulty": "intermediate",
+    "prompt_text": "Your app's store rating dropped from 4.5 to 3.2 right after the last update. How do you respond?",
+    "hints": [
+      "Clarify: read the actual reviews first — is this about a bug, a removed feature, or a UI change people dislike?",
+      "Focus on the segment leaving reviews — often your most engaged users, whose complaints carry outsized signal.",
+      "Hypotheses: a shipped bug, a beloved feature removed/changed, or a redesign that broke muscle memory for existing users.",
+      "The fastest fix is often addressing the specific top complaint (e.g. a bug fix or reverting one change), not a full redesign response.",
+      "Track rating trend post-fix and read new reviews for confirmation, rather than relying on the aggregate score alone."
+    ]
+  },
+  {
+    "id": "growth-05",
+    "category": "growth",
+    "difficulty": "beginner",
+    "prompt_text": "Users frequently drop off at step 3 of your 5-step onboarding flow. What's your approach?",
+    "hints": [
+      "Clarify what step 3 actually asks of the user — is it a form, a permission request, or a decision point?",
+      "Consider whether the drop-off is uniform or concentrated in one acquisition channel or device type.",
+      "Hypotheses: step 3 asks for something users aren't ready to give yet (e.g. payment info), it's confusing, or it feels unnecessary this early.",
+      "Consider moving step 3 later (after users see value) or making it optional rather than blocking.",
+      "Track step-by-step funnel completion rate, and specifically compare completion rate with vs without step 3 removed/reordered (A/B test)."
+    ]
+  }
+]
