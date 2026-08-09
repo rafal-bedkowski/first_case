@@ -1,4 +1,4 @@
-# First Case
+# Framely
 
 Product sense interview practice tool — for people who've never done one before.
 Click "give me a case", get a random prompt (consumer / B2B / AI-LLM / growth)
@@ -71,4 +71,3 @@ them in the repo).
 
 Week 1 MVP: random case + framework guide + basic event logging.
 Feedback form (table already exists) is week 2.
-# first_case

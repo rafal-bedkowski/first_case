@@ -20,7 +20,7 @@ def test_health():
 def test_index_page_loads():
     res = client.get("/")
     assert res.status_code == 200
-    assert "First Case" in res.text
+    assert "Framely" in res.text
 
 
 def test_random_case_returns_a_case():

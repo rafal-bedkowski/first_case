@@ -13,7 +13,7 @@ from app.models import Case, EventIn, FeedbackIn
 APP_DIR = Path(__file__).parent
 DATA_DIR = APP_DIR.parent / "data"
 
-app = FastAPI(title="First Case — Product Sense Practice Tool")
+app = FastAPI(title="Framely — Product Sense Practice Tool")
 
 app.mount("/static", StaticFiles(directory=APP_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=APP_DIR / "templates")
